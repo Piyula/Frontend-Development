@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Gallery</title>
+    <link rel="icon" href="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\download (1).png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 class="title">Image Gallery</h1>
+
+<div class="top-bar">
+    <input type="text" id="searchInput" placeholder="Search images...">
+
+    <select id="categoryFilter">
+        <option value="all">All</option>
+        <option value="nature">Nature</option>
+        <option value="food">Food</option>
+        <option value="animal">Animal</option>
+        <option value="bird">Bird</option>
+        <option value="motivation">Motivation</option>
+        <option value="family">Family</option>
+    </select>
+
+    <button id="darkModeBtn">Dark Mode</button>
+</div>
+
+<div class="gallery">
+    <!-- Nature -->
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\Waves_1024.jpg" class="gallery-img" data-category="nature" alt="Nature 1">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\beautiful-rain-forest-ang-ka-nature-trail-doi-inthanon-national-park-thailand-36703721.webp" class="gallery-img" data-category="nature" alt="Nature 2">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\Zugpsitze_mountain.jpg" class="gallery-img" data-category="nature" alt="Nature 3">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (3).jpeg" class="gallery-img" data-category="nature" alt="Nature 4">
+
+    <!-- Food -->
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\download.jpeg" class="gallery-img" data-category="food" alt="Food 1">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\download (1).jpeg" class="gallery-img" data-category="food" alt="Food 2">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\download (2).jpeg" class="gallery-img" data-category="food" alt="Food 3">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (5).jpeg" class="gallery-img" data-category="food" alt="Food 4">
+
+    <!-- Animal -->
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images.jpeg" class="gallery-img" data-category="animal" alt="Animal 1">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (6).jpeg" class="gallery-img" data-category="animal" alt="Animal 2">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (7).jpeg" class="gallery-img" data-category="animal" alt="Animal 3">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (8).jpeg" class="gallery-img" data-category="animal" alt="Animal 4">
+
+    <!-- Bird -->
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\parrot.avif" class="gallery-img" data-category="bird" alt="Bird 1">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\download (3).jpeg" class="gallery-img" data-category="bird" alt="Bird 2">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (9).jpeg" class="gallery-img" data-category="bird" alt="Bird 3">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (10).jpeg" class="gallery-img" data-category="bird" alt="Bird 4">
+
+    <!-- Motivation & Family -->
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (1).jpeg" class="gallery-img" data-category="motivation" alt="Motivation 1">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (14).jpeg" class="gallery-img" data-category="motivation" alt="Motivation 2">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (12).jpeg" class="gallery-img" data-category="family" alt="Family 1">
+    <img src="C:\Users\Shiya\Desktop\Frontend Project\Image Gallery\images (13).jpeg" class="gallery-img" data-category="family" alt="Family 2">
+</div>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox">
+    <span id="closeBtn">&times;</span>
+    <img id="lightboxImg" src="">
+    <div class="controls">
+        <button id="prevBtn">Prev</button>
+        <button id="nextBtn">Next</button>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
